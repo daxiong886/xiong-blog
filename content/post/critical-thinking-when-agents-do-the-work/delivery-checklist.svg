@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620" role="img" aria-labelledby="title desc">
+<title id="title">让验证有据可查</title><desc id="desc">定义完成标准、查看实际证据、检查仍未覆盖的内容。</desc>
+<rect width="720" height="620" rx="24" fill="#f4f5f7"/>
+<g font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif">
+<text x="44" y="58" font-size="17" letter-spacing="2" fill="#666">A SMALL DELIVERY CHECKLIST</text>
+<text x="44" y="106" font-size="34" font-weight="700" fill="#202124">让验证有据可查</text>
+<g fill="#fff" stroke="#dde0e4"><rect x="44" y="140" width="632" height="112" rx="16"/><rect x="44" y="280" width="632" height="112" rx="16"/><rect x="44" y="420" width="632" height="112" rx="16"/></g>
+<g fill="none" stroke="#666" stroke-width="2"><rect x="68" y="172" width="26" height="26" rx="6"/><rect x="68" y="312" width="26" height="26" rx="6"/><rect x="68" y="452" width="26" height="26" rx="6"/></g>
+<g fill="#202124" font-size="28" font-weight="650"><text x="112" y="195">开始前：定义完成标准</text><text x="112" y="335">执行后：查看实际证据</text><text x="112" y="475">交付前：检查遗漏</text></g>
+<g fill="#62666c" font-size="23"><text x="68" y="230">先写清楚，什么结果才算完成。</text><text x="68" y="370">测试、截图、日志，实际证明了什么？</text><text x="68" y="510">哪些假设、边界和风险还没有被验证？</text></g>
+<text x="44" y="581" font-size="22" fill="#62666c">一个通过标记，只能证明它实际检查过的事。</text>
+</g></svg>
