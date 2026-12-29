@@ -18,7 +18,7 @@ Addy Osmani 谈 Agent 工作流中的批判性思维：识别认知卸载与认�
 **原文：** [Critical thinking when agents do the work](https://x.com/i/article/2116367635365695488)（X 长文）  
 **译文来源：** [Prayer 的数字城堡](https://prayerlaputa.com/2026/11/03/critical-thinking-when-agents-do-the-work/)（2026 年 11 月 3 日）
 
-*转载说明：本文依据所提供的获授权译文整理，保留关键专有名词与术语，仅调整章节及阅读排版。两张图解为本站增补，并非原作者配图。下文第一人称均指原作者。*
+*转载说明：本文依据所提供的译文整理，保留关键专有名词与术语，仅调整章节及阅读排版。两张图解为本站增补，并非原作者配图。下文第一人称均指原作者。*
 
 ---
 
